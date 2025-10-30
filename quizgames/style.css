@@ -1,0 +1,154 @@
+
+/* ======== RESET GLOBAL ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ======== ESTILO GERAL ======== */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0d0d0d; /* preto */
+    color: #f5f5f5; /* branco suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ======== CONTAINER ======== */
+.container {
+    background: linear-gradient(to right, #1a1a1a, #2b0000); /* preto + vermelho escuro */
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+    padding: 30px;
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* ======== TÍTULOS ======== */
+h1 {
+    font-size: 2.6rem;
+    color: #ff1a1a;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+h3, h4, h5 {
+    font-size: 1.4rem;
+    color: #f5f5f5;
+    margin: 12px 0;
+}
+
+h4 strong {
+    color: #ff4d4d;
+    text-transform: uppercase;
+}
+
+/* ======== LINHA DIVISÓRIA ======== */
+hr {
+    border: 0;
+    height: 2px;
+    background: #ff1a1a;
+    margin: 20px 0;
+}
+
+/* ======== INPUT ======== */
+input[type="number"] {
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ff1a1a;
+    background: #1a1a1a;
+    color: #fff;
+    width: 60%;
+    margin: 10px 0 20px;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #ff4d4d;
+    background-color: #2b0000;
+    outline: none;
+}
+
+/* ======== BOTÕES ======== */
+.btn {
+    background-color: #ff1a1a;
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 12px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #b30000;
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    background-color: #1a1a1a;
+    color: #ff1a1a;
+    border: 2px solid #ff1a1a;
+}
+
+.btn-secondary:hover {
+    background-color: #ff1a1a;
+    color: #fff;
+}
+
+/* ======== RESULTADOS ======== */
+.result-value {
+    color: #ff4d4d;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* ======== ALTERNATIVAS ======== */
+div h3 {
+    font-size: 1.2rem;
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: 1px solid #ff1a1a;
+}
+
+div h3:hover {
+    background-color: #ff1a1a;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* ======== LINKS ======== */
+a {
+    font-size: 1.1rem;
+    color: #ff4d4d;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #fff;
+}
+
+/* ======== ANIMAÇÃO ======== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
